@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Watch Companion</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --card: #ffffff;
+      --text: #17170f;
+      --muted: #5b6472;
+      --border: #c9d0d8;
+      --accent: #1a2332;
+      --stripe: #f5c518;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11161f;
+        --card: #1a2332;
+        --text: #f2f4f7;
+        --muted: #a5b0be;
+        --border: #334155;
+        --accent: #f5c518;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--stripe);
+      border-radius: 10px;
+      padding: 32px 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    h2 { margin: 26px 0 8px; font-size: 18px; }
+    p, li { color: var(--text); font-size: 15px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+    a { color: var(--accent); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Watch Companion</h1>
+    <p class="meta">Last updated: December 6, 2026</p>
+
+    <p>Watch Companion is designed with user privacy and local-first control in mind. This policy explains what information the extension processes, where it is stored, and when it is transmitted.</p>
+
+    <h2>1. What Data Watch Companion Processes</h2>
+    <ul>
+      <li><strong>Video Metadata &amp; Transcripts:</strong> Video title, channel name, playback timestamps, and video captions/transcripts on pages where you activate Watch Companion.</li>
+      <li><strong>Your Questions &amp; Follow-Up Chat:</strong> Questions you enter in the Watch Companion side panel during a viewing session.</li>
+      <li><strong>User-Initiated Audio Segments (Optional):</strong> When a video lacks captions and you explicitly start Live Audio Capture, short audio clips from that active tab are processed while recording is active.</li>
+      <li><strong>Preferences &amp; Provider Credentials:</strong> Your chosen language, overlay layout, font size, persona preferences, and any API keys or OpenRouter OAuth key you supply.</li>
+    </ul>
+    <p>Watch Companion does not collect unrelated browsing history, passwords, financial data, location data, or behavioral analytics.</p>
+
+    <h2>2. How Data Is Stored</h2>
+    <p>All settings, API credentials, cached commentary cards, session chat history, and diagnostic logs are stored locally on your device using Chrome's local and session extension storage. Watch Companion does not use <code>chrome.storage.sync</code> and does not send telemetry to developer servers.</p>
+
+    <h2>3. How Data Is Used &amp; Third-Party AI Providers</h2>
+    <p>In <strong>Demo Mode</strong>, commentary cards are generated locally on your device with no external requests. When you explicitly configure an AI provider (<strong>OpenRouter</strong>, <strong>Google Gemini</strong>, <strong>OpenAI</strong>, <strong>Anthropic Claude</strong>, or a custom/local endpoint), transcript excerpts, your questions, and optional live audio clips are sent directly from your browser to that provider solely to generate your responses.</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      <li><a href="https://openai.com/policies/privacy-policy" rel="noopener noreferrer">OpenAI Privacy Policy</a></li>
+      <li><a href="https://www.anthropic.com/legal/privacy" rel="noopener noreferrer">Anthropic Privacy Policy</a></li>
+      <li><a href="https://openrouter.ai/privacy" rel="noopener noreferrer">OpenRouter Privacy Policy</a></li>
+    </ul>
+
+    <h2>4. Data Sharing &amp; Selling</h2>
+    <p>Watch Companion does not sell, rent, or trade user data to third parties, and does not use user data for advertising, profiling, or creditworthiness determinations.</p>
+
+    <h2>5. Data Retention &amp; User Controls</h2>
+    <p>Session chat history clears when the browser closes or when you click <strong>Sohbeti Temizle</strong>. Local cache, logs, and credentials can be removed anytime via <strong>Önbelleği Temizle</strong>, <strong>Temizle</strong>, <strong>Bağlantıyı Kes</strong>, or by uninstalling the extension.</p>
+
+    <h2>6. Contact</h2>
+    <p>Publisher: <strong>Geoproje Mühendislik &amp; Danışmanlık</strong></p>
+    <p>If you have questions or privacy requests, please contact: <a href="mailto:ozanbilal@geoproje.com.tr">ozanbilal@geoproje.com.tr</a></p>
+  </main>
+</body>
+</html>
